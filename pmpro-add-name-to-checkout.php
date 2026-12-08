@@ -235,9 +235,18 @@ function pmproan2c_update_first_and_last_name_after_checkout( $user_id ) {
 	}
 	// phpcs:enable WordPress.Security.NonceVerification.Recommended, WordPress.Security.ValidatedSanitizedInput.MissingUnslash
 
+	// Get the user's name before updating it so we can tell whether their display name was based on it.
+	$user          = get_userdata( $user_id );
+	$old_full_name = $user ? trim( $user->first_name . ' ' . $user->last_name ) : '';
+
 	update_user_meta( $user_id, 'first_name', $first_name );
 	update_user_meta( $user_id, 'last_name', $last_name );
-	update_user_meta( $user_id, 'display_name', $first_name . ' ' . $last_name );
+
+	// display_name is a wp_users column, not user meta. Only update it if the user hasn't chosen a custom display name.
+	$new_full_name = trim( $first_name . ' ' . $last_name );
+	if ( $user && '' !== $new_full_name && $new_full_name !== $user->display_name && ( $user->display_name === $user->user_login || $user->display_name === $old_full_name ) ) {
+		wp_update_user( array( 'ID' => $user_id, 'display_name' => $new_full_name ) );
+	}
 
 	// unset the user fields in session
 	unset( $_SESSION['first_name'] );
