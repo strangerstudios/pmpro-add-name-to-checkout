@@ -2,24 +2,24 @@
 # This file is distributed under the same license as the Paid Memberships Pro - Add Name to Checkout plugin.
 msgid ""
 msgstr ""
-"Project-Id-Version: Paid Memberships Pro - Add Name to Checkout 0.7.4\n"
-"Report-Msgid-Bugs-To: info@paidmembershipspro.com\n"
-"Last-Translator: Paid Memberships Pro <info@paidmembershipspro.com>\n"
-"Language-Team: Paid Memberships Pro <info@paidmembershipspro.com>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-09-29T15:42:16+00:00\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: Paid Memberships Pro <info@paidmembershipspro.com>\n"
+"Last-Translator: Paid Memberships Pro <info@paidmembershipspro.com>\n"
+"MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.12.0\n"
+"POT-Creation-Date: 2026-12-09T18:07:47+00:00\n"
+"Project-Id-Version: Paid Memberships Pro - Add Name to Checkout 0.7.5\n"
+"Report-Msgid-Bugs-To: info@paidmembershipspro.com\n"
 "X-Domain: pmpro-add-name-to-checkout\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
 #: pmpro-add-name-to-checkout.php:90
 msgid "Account Information"
 msgstr ""
 
 #. Description of the plugin
-#: pmpro-add-name-to-checkout.php
+#: pmpro-add-name-to-checkout.php:5
 msgid "Adds first and last name fields to the user account section at checkout for Paid Memberships Pro."
 msgstr ""
 
@@ -35,7 +35,7 @@ msgstr ""
 
 #. URI of the plugin
 #. Plugin URI of the plugin
-#: pmpro-add-name-to-checkout.php
+#: pmpro-add-name-to-checkout.php:4
 msgid "https://www.paidmembershipspro.com/add-ons/add-first-last-name-to-checkout/"
 msgstr ""
 
@@ -67,6 +67,7 @@ msgstr ""
 #: pmpro-add-name-to-checkout.php:288
 #: pmpro-add-name-to-checkout.php:284
 #: pmpro-add-name-to-checkout.php:298
+#: pmpro-add-name-to-checkout.php:311
 msgid "Support"
 msgstr ""
 
@@ -101,21 +102,22 @@ msgstr ""
 #: pmpro-add-name-to-checkout.php:288
 #: pmpro-add-name-to-checkout.php:284
 #: pmpro-add-name-to-checkout.php:298
+#: pmpro-add-name-to-checkout.php:311
 msgid "Visit Customer Support Forum"
 msgstr ""
 
 #. Plugin Name of the plugin
-#: pmpro-add-name-to-checkout.php
+#: pmpro-add-name-to-checkout.php:3
 msgid "Paid Memberships Pro - Add Name to Checkout"
 msgstr ""
 
 #. Author of the plugin
-#: pmpro-add-name-to-checkout.php
+#: pmpro-add-name-to-checkout.php:9
 msgid "Paid Memberships Pro"
 msgstr ""
 
 #. Author URI of the plugin
-#: pmpro-add-name-to-checkout.php
+#: pmpro-add-name-to-checkout.php:10
 msgid "https://www.paidmembershipspro.com/"
 msgstr ""
 
@@ -124,6 +126,7 @@ msgstr ""
 #: pmpro-add-name-to-checkout.php:287
 #: pmpro-add-name-to-checkout.php:283
 #: pmpro-add-name-to-checkout.php:297
+#: pmpro-add-name-to-checkout.php:310
 msgid "View Documentation"
 msgstr ""
 
@@ -132,5 +135,6 @@ msgstr ""
 #: pmpro-add-name-to-checkout.php:287
 #: pmpro-add-name-to-checkout.php:283
 #: pmpro-add-name-to-checkout.php:297
+#: pmpro-add-name-to-checkout.php:310
 msgid "Docs"
 msgstr ""
