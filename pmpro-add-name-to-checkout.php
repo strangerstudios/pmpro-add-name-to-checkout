@@ -244,7 +244,7 @@ function pmproan2c_update_first_and_last_name_after_checkout( $user_id ) {
 
 	// display_name is a wp_users column, not user meta. Only update it if the user hasn't chosen a custom display name.
 	$new_full_name = trim( $first_name . ' ' . $last_name );
-	if ( $user && '' !== $new_full_name && $new_full_name !== $user->display_name && ( $user->display_name === $user->user_login || $user->display_name === $old_full_name ) ) {
+	if ( $user && '' !== $new_full_name && wp_unslash( $new_full_name ) !== $user->display_name && ( $user->display_name === $user->user_login || $user->display_name === $old_full_name ) ) {
 		wp_update_user( array( 'ID' => $user_id, 'display_name' => $new_full_name ) );
 	}
 
