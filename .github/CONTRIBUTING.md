@@ -20,7 +20,7 @@ __Please Note:__ GitHub is for bug reports and contributions only. If you have a
 * For bug fixes, checkout the DEV branch of the PMPro repository.
 * For new features and enhancements, checkout the branch for the version the feature is milestoned for.
 * Make sure to pull in any "upstream" changes first.
-	* Use `git remote add upstream https://github.com/strangerstudios/paid-memberships-pro.git` to set the upstream repo
+	* Use `git remote add upstream https://github.com/strangerstudios/pmpro-add-name-to-checkout.git` to set the upstream repo
 	* Use `git checkout dev` to get on the development branch.
 	* Use `git pull upstream dev` to get the latest updates.
 	* Use `git push` to push those updates to your fork.
